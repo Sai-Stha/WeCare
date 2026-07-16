@@ -1,0 +1,12 @@
+101,Vitamin C Serum,Garnier,111,1500,France
+
+102,Skin Cleanser,Cetaphil,175,750,Switzerland
+
+103,Sunscreen,Aqualogica,150,600,India
+
+104,Softskin Lotion,Vaseline,100,350,Nepal
+
+105,Face Wash,Himalaya,150,150,Nepal
+
+106,Moisturizer,Lakme,100,450,India
+
